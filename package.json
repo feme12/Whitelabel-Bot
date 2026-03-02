@@ -23,7 +23,7 @@
   "homepage": "https://github.com/feme12/Discord-bot-template#readme",
   "dependencies": {
     "colors": "^1.4.0",
-    "commandkit": "^0.1.10",
+    "commandkit": "^1.2.0",
     "discord.js": "^14.21.0",
     "dotenv": "^17.2.1"
   }
